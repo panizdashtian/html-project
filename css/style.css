@@ -1,0 +1,292 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+  /* ===HEADER== */
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+
+    position:sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.nav a{
+    text-decoration: none;
+    color: white;
+    margin-left: 25px;
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+.nav a:hover{
+    color: #7CFFB2;
+    transform: scale(1.1);
+}
+
+.nav a::after{
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #7CFFB2;
+    transition: 0.3s;
+}
+
+.nav a:hover::after{
+    width: 100%;
+}
+
+.btn{
+    background: #7CFFB2;
+    color: #0f2027;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-left: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: white;
+}
+
+/* = HERO SECTION= */
+
+.hero{
+    height: 80vh;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("../images/hero2.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content{
+    max-width: 600px;
+}
+
+.hero h2{
+    font-size: 50px;
+    margin-bottom: 15px;
+    white-space: nowrap;
+}
+
+.hero p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.hero-btn{
+    background: #7CFFB2;
+    color: #111;
+
+    padding: 12px 25px;
+    border-radius: 25px;
+
+    text-decoration: none;
+    font-size: 16px;
+
+    transition: 0.3s ease;
+}
+
+.hero-btn:hover{
+    background: white;
+    transform: scale(1.1);
+}
+
+/* =GRID CARDS=*/
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card{
+    background: #f9f9f9;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+/* ==ABOUT SECTION== */
+.about{
+    padding: 50px 20px;
+    background: #f7f7f7;
+    text-align: center;
+    color: #2c5364;
+}
+
+.about h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.about-text{
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+    color: #444;
+}
+
+ /* ==TEAM GRID (ABOUT)== */
+
+.team-title{
+    margin-top: 40px;
+    font-size: 26px;
+    color: #2c5364;
+}
+
+.team-grid{
+    margin-top: 25px;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+.team-card{
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.team-card:hover{
+    transform: translateY(-5px);
+}
+
+.team-card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.team-card h4{
+    margin: 8px 0;
+    font-size: 18px;
+}
+
+.role{
+    color: #2c5364;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.team-card p{
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+/* ==MISSION SECTION== */
+
+.mission{
+    padding: 50px 20px;
+}
+
+.mission h2{
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #2c5364;
+    text-align: center;
+}
+
+.mission-text{
+    max-width: 600px;
+    margin: auto;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #444;
+    text-align: center;
+}
+
+/* ==CONTACT FORM== */
+.contact-form form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input,
+textarea,
+button{
+    margin: 8px 0;
+    padding: 8px;
+}
+
+/* =FOOTER= */
+
+.footer{
+    background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    margin-top: 40px;
+}
+
+.footer p{
+    margin: 0;
+}
+
+.footer a{
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer a:hover{
+    color: #7CFFB2;
+}
